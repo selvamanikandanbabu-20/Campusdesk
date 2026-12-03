@@ -1,0 +1,67 @@
+[
+  {
+    "id": "CMP-1001",
+    "studentName": "Arun Kumar",
+    "registerNumber": "31185102001",
+    "department": "CSE",
+    "category": "Classroom",
+    "title": "Projector not working",
+    "description": "The projector in the second-year classroom is not turning on during lectures.",
+    "location": "Block A - Room 204",
+    "status": "Pending",
+    "priority": "Medium",
+    "createdAt": "2026-11-27T08:30:00.000Z"
+  },
+  {
+    "id": "CMP-1002",
+    "studentName": "Priya S",
+    "registerNumber": "31185102002",
+    "department": "ECE",
+    "category": "Hostel",
+    "title": "Water supply issue",
+    "description": "Water supply was interrupted in the hostel wash area.",
+    "location": "Girls Hostel",
+    "status": "In Progress",
+    "priority": "High",
+    "createdAt": "2026-11-28T06:15:00.000Z"
+  },
+  {
+    "id": "CMP-1003",
+    "studentName": "Mohammed Ali",
+    "registerNumber": "31185102003",
+    "department": "IT",
+    "category": "Transport",
+    "title": "Bus timing clarification",
+    "description": "Requesting an updated schedule for the evening college bus.",
+    "location": "Transport Office",
+    "status": "Resolved",
+    "priority": "Low",
+    "createdAt": "2026-11-25T10:00:00.000Z"
+  },
+  {
+    "id": "CMP-1004",
+    "studentName": "Divya R",
+    "registerNumber": "31185102004",
+    "department": "CSE",
+    "category": "Infrastructure",
+    "title": "Library computer maintenance",
+    "description": "Some computers in the library need maintenance.",
+    "location": "Central Library",
+    "status": "Pending",
+    "priority": "Medium",
+    "createdAt": "2026-11-29T12:40:00.000Z"
+  },
+  {
+    "id": "CMP-1005",
+    "studentName": "Karthik M",
+    "registerNumber": "31185102005",
+    "department": "MECH",
+    "category": "Cleanliness",
+    "title": "Classroom cleaning request",
+    "description": "Please arrange cleaning before the afternoon session.",
+    "location": "Block C - Room 105",
+    "status": "Resolved",
+    "priority": "Low",
+    "createdAt": "2026-11-30T07:20:00.000Z"
+  }
+]
